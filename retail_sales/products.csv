@@ -1,9 +1,0 @@
-product_id,name,price,stock
-P001,Notebook,45.50,120
-P002,Pen Pack,30.00,8
-P003,Backpack,799.00,15
-P004,Water Bottle,150.00,4
-P005,Desk Lamp,520.00,25
-P006,Headphones,1299.00,6
-P002,Pen Pack Duplicate,30.00,50
-P007,Mystery Item,,10
